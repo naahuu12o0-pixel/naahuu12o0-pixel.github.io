@@ -1,0 +1,30 @@
+<html>
+<head>
+<title>Planilla</title>
+</head>
+<body bgcolor="#C0D9D9" text="#000000">
+<h1>Esta p&aacute;gina es una prueba.
+<br><br>
+<a href="../guias.html" style="
+  display: inline-block;
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+">
+⬅ Volver al inicio
+</a>
+
+<script>
+  const btn = document.querySelector('a[href="../index.html"]');
+  btn.addEventListener('mouseover', () => btn.style.background = '#0056b3');
+  btn.addEventListener('mouseout', () => btn.style.background = '#007bff');
+</script>
+
+</body>
+</html>
